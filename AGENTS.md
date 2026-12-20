@@ -1,7 +1,7 @@
-# Running the three-app workflow
+# Running the paste-script workflow
 
-For a production request, follow [PLAYBOOK.md](PLAYBOOK.md). Its [app references](skills/clonevoice-videosly-videoexpress-your-voice-videos/SKILL.md) give the control names, tool arguments and fallback branches. A request to review or edit these files is a documentation task.
+For production, follow [PLAYBOOK.md](PLAYBOOK.md) and its skill references. The user pastes an exact narration script; do not ask them for an idea instead or write/rewrite the script. Reuse a finished clone where possible. An MP3 is needed only to create a missing clone.
 
-Use browser automation at app.clonevoice.ai for the MP3 and at app.videoexpress.ai for private silent shots. Only Videosly has a direct MCP. Use it to find the connected shots, assemble them with the connected clone, and edit, review and optionally render the project.
+Use browser automation at app.clonevoice.ai for voice cloning and at app.videoexpress.ai for private, silent visual clips. Use Videosly MCP for media lookup, assembly, review and optional render. Keep script passages exact, and make video prompts describe pictures only.
 
-If MCP cannot perform a particular step, follow the [Videosly browser fallback](skills/clonevoice-videosly-videoexpress-your-voice-videos/references/videosly-browser-fallback.md) at app.videosly.ai for that step and resume MCP on the same project. Signed-in fallback steps are **(to confirm in app)**. Keep the exact clone and approved narration. Leave login, credentials, keys, consent, Terms, authorization, billing and user screens to the human.
+If MCP cannot do one step, follow the Videosly browser fallback and resume MCP on the same project. Leave credentials, keys, sign-in, consent, permissions, Terms, billing and user screens to the human. Use only the exact requested clone; stop if it cannot be applied and a different narrator would be required.
