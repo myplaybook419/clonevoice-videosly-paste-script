@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0 (paste-script edition)
+
+- Changed the workflow intake from an idea to a full script pasted by the user. The script is now the verbatim source for all narration.
+- Clarified that an MP3 is needed only when a finished voice clone does not already exist.
+- Added exact passage segmentation, runtime estimation, and visual-only clip prompting; no agent-written narration, trimming, or extra spoken lines.
+
+
 ## 0.3.1 (2026-12-04, stall guard)
 
 - Found why two test videos hung on "generating": CloneVoice had finished every voice take and Videosly never picked one up. It happened only when several cloned-voice videos overlapped.
