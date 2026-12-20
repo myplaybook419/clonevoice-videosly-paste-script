@@ -1,15 +1,17 @@
-# Your Voice, Your Video
+# Your Script, Your Voice, Your Video
 
-Give the agent **one MP3 of your voice and one idea**. CloneVoice makes the narrator. VideoExpress makes the silent shots. Videosly brings both into one editable, captioned video. You can ask for a different shot, caption style or music track in the same project, then request an MP4.
+Paste your complete narration script into the chat. The workflow uses it verbatim, scene by scene. A voice MP3 is only needed if you do not already have a finished CloneVoice clone. CloneVoice makes the narrator. VideoExpress makes the silent shots. Videosly brings both into one editable, captioned video. You can ask for a different shot, caption style or music track in the same project, then request an MP4.
 
-**Version 0.3.1, tested end to end on 2026-12-04.** One full run went from a cloned voice in CloneVoice, through two private silent clips made in VideoExpress, to a narrated, captioned Videosly project in that voice. What the run confirmed, and what it did not, is in [docs/tested-run.md](docs/tested-run.md). Steps still marked **(to confirm in app)** were not part of that run.
+**Paste-script edition, based on version 0.3.1.** One full run went from a cloned voice in CloneVoice, through two private silent clips made in VideoExpress, to a narrated, captioned Videosly project in that voice. What the run confirmed, and what it did not, is in [docs/tested-run.md](docs/tested-run.md). Steps still marked **(to confirm in app)** were not part of that run.
 
 ## Quick start
 
 1. Use a chat that has browser automation and the Videosly MCP. You need access to voice cloning in CloneVoice, clip generation in VideoExpress and MCP in Videosly. Videosly documents MCP as an All-Access feature. [Videosly setup help](https://videosly.ai/knowledge-base/getting-started/)
-2. Paste the [short prompt](PROMPT_COMPACT.md), attach the MP3 and describe the video. For example, “This is my voice. Explain why water gathers on the outside of a cold glass, in landscape.” [ChatGPT setup](CHATGPT_SETUP.md)
+2. Paste the [short prompt](PROMPT_COMPACT.md) and your exact narration script. Add visual preferences if you want. Attach an MP3 only when you need a new voice clone. [ChatGPT setup](CHATGPT_SETUP.md)
 3. Approve the segmented narration. The agent uses your existing app connections or brings you to the step that needs your private sign-in, key or consent. The default is about 30 seconds, vertical, with captions and no music.
 4. Review the editable Videosly project. Ask for an MP4 when you want a file.
+
+The script is the complete spoken content. The agent does not draft, rewrite or add spoken lines. It shows exact passage splits and an estimated runtime for approval. A long script is not cut to fit a target duration.
 
 ## How the apps connect
 
